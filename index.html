@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#EEF2F7 !important;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Target</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background-color: #EEF2F7 !important; color-scheme: light !important; }
+  body { background-color: #EEF2F7 !important; font-family: 'Inter', sans-serif; min-height: 100vh; display: flex; justify-content: center; }
+  .page { width: 100%; max-width: 480px; background-color: #EEF2F7 !important; padding: 36px 20px 60px; }
+
+  /* HEADER */
+  .headline {
+    font-size: 26px; font-weight: 900;
+    color: #CC0000 !important;
+    text-align: center; margin-bottom: 10px;
+    line-height: 1.2;
+  }
+  .subtext {
+    font-size: 14px; color: #666666 !important;
+    text-align: center; line-height: 1.65;
+    margin-bottom: 32px; padding: 0 10px;
+  }
+  .subtext strong { color: #CC0000 !important; font-weight: 700; }
+
+  /* HOW TO */
+  .how-title {
+    font-size: 18px; font-weight: 800;
+    color: #111111 !important;
+    text-align: center; margin-bottom: 16px;
+  }
+
+  /* STEPS */
+  .steps { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+  .step {
+    background: #ffffff !important;
+    border-radius: 14px; padding: 18px 18px;
+    display: flex; align-items: center; gap: 16px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    border: 1px solid #F0E0E0 !important;
+  }
+  .step-num {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, #CC0000, #880000) !important;
+    color: #ffffff !important;
+    font-size: 17px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 3px 10px rgba(153,0,0,0.35);
+  }
+  .step-text { font-size: 15px; font-weight: 500; color: #222222 !important; line-height: 1.4; }
+
+  /* CTA */
+  .cta-btn {
+    display: flex; align-items: center; justify-content: center;
+    width: 100%; padding: 20px;
+    background: linear-gradient(135deg, #CC0000, #880000) !important;
+    color: #ffffff !important;
+    border: none; border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px; font-weight: 900;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    cursor: pointer; text-decoration: none;
+    box-shadow: 0 6px 20px rgba(153,0,0,0.38);
+    transition: opacity 0.2s, transform 0.1s;
+    margin-bottom: 28px;
+  }
+  .cta-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .cta-btn:active { transform: translateY(0); }
+
+  /* FAQ */
+  .faq-title {
+    font-size: 20px; font-weight: 800;
+    color: #111111 !important;
+    text-align: center; margin-bottom: 16px;
+  }
+  .faq-list {
+    background: #ffffff !important;
+    border-radius: 14px; overflow: hidden;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    border: 1px solid #F0E0E0 !important;
+  }
+  .faq-item { border-bottom: 1px solid #F5EEEE !important; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-question {
+    width: 100%; background: transparent !important; border: none;
+    padding: 18px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500;
+    color: #222222 !important; cursor: pointer; text-align: left; gap: 12px;
+  }
+  .faq-chevron {
+    color: #888888 !important; font-size: 16px; flex-shrink: 0;
+    transition: transform 0.25s;
+  }
+  .faq-item.open .faq-chevron { transform: rotate(180deg); color: #CC0000 !important; }
+  .faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    font-size: 13px; color: #666666 !important; line-height: 1.7;
+    padding: 0 20px; background: transparent !important;
+  }
+  .faq-item.open .faq-answer { max-height: 200px; padding: 0 20px 16px; }
+
+  @media (prefers-color-scheme: dark) {
+    html, body, .page { background-color: #EEF2F7 !important; }
+    .step, .faq-list { background-color: #ffffff !important; }
+    .headline { color: #CC0000 !important; }
+    .step-text, .faq-question { color: #222222 !important; }
+    .faq-answer { color: #666666 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <h1 class="headline">Target</h1>
+  <p class="subtext">Complete a few simple steps and receive a gift card reward worth up to <strong>$500</strong></p>
+
+  <!-- HOW TO -->
+  <div class="how-title">How To Claim Your Gift Card</div>
+
+  <!-- STEPS -->
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">Click on "CLAIM NOW" below</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">Enter your email and basic information</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">Complete 3–5 recommended deals</div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-text">Claim reward in your email</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <a href="https://trksy.org/aff_c?offer_id=2746&aff_id=187762" target="_blank" rel="noopener" class="cta-btn">Claim Now</a>
+
+  <!-- FAQ -->
+  <div class="faq-title">Frequently Asked Questions</div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What are deals?
+        <span class="faq-chevron">&#8964;</span>
+      </button>
+      <div class="faq-answer">Deals are sponsored offers from our partners that may include app downloads, sign-ups, and trials from various brands.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How many deals do I have to do?
+        <span class="faq-chevron">&#8964;</span>
+      </button>
+      <div class="faq-answer">You need to complete 3–5 recommended deals as outlined in the offer terms to qualify for your reward.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        When will I receive my reward?
+        <span class="faq-chevron">&#8964;</span>
+      </button>
+      <div class="faq-answer">Eligible participants receive their reward within 24–48 hours after all requirements have been verified.</div>
+    </div>
+  </div>
+
+</div>
+<script>
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+</body>
+</html>
